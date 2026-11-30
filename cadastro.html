@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cadastro</title>
+  <link rel="stylesheet" href="/estilo.css" />
+</head>
+<body>
+  <main>
+    <h1>Cadastro</h1>
+    <form action="/cadastra" method="POST">
+      <label for="usuario">Usuário</label>
+      <input id="usuario" type="text" name="usuario" required />
+
+      <label for="email">E-mail</label>
+      <input id="email" type="email" name="email" required />
+
+      <label for="senha">Senha</label>
+      <input id="senha" type="password" name="senha" required />
+
+      <button type="submit">Cadastrar</button>
+    </form>
+    <p><a href="/login">Ir para Login</a> | <a href="/">Projetos</a></p>
+  </main>
+</body>
+</html>
